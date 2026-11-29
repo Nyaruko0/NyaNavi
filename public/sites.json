@@ -626,7 +626,7 @@
       "网页端"
     ],
     "nsfw": false,
-    "pinned": false,
+    "pinned": true,
     "accent": "#10b981"
   },
   {
