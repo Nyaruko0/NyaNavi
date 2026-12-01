@@ -1,5 +1,19 @@
 [
   {
+    "id": "custom-1796148308744",
+    "name": "目标是h游戏大师",
+    "url": "https://hgalgamemaster.xyz/",
+    "category": "acg_games",
+    "description": "自定义添加站点",
+    "costTier": "free",
+    "costLabel": "免费",
+    "clients": [],
+    "tags": [],
+    "nsfw": true,
+    "pinned": false,
+    "accent": "#ec4899"
+  },
+  {
     "id": "custom-1795951378310",
     "name": "deeplearning",
     "url": "https://www.deeplearning.ai/",
