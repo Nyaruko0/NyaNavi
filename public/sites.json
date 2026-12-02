@@ -1,5 +1,19 @@
 [
   {
+    "id": "custom-1796228461930",
+    "name": "硅基流动",
+    "url": "https://www.siliconflow.cn/",
+    "category": "work_ai",
+    "description": "国模API",
+    "costTier": "free",
+    "costLabel": "免费",
+    "clients": [],
+    "tags": [],
+    "nsfw": false,
+    "pinned": true,
+    "accent": "#10b981"
+  },
+  {
     "id": "custom-1796148308744",
     "name": "目标是h游戏大师",
     "url": "https://hgalgamemaster.xyz/",
@@ -4182,7 +4196,8 @@
     "costTier": "free",
     "costLabel": "开源免费",
     "nsfw": false,
-    "accent": "#3b82f6"
+    "accent": "#3b82f6",
+    "pinned": true
   },
   {
     "id": "chrome-programmercarl",
@@ -4199,7 +4214,7 @@
     "costLabel": "免费",
     "nsfw": false,
     "accent": "#0ea5e9",
-    "pinned": false
+    "pinned": true
   },
   {
     "id": "chrome-xiaolincoding",
@@ -4233,7 +4248,8 @@
     "costTier": "free",
     "costLabel": "免费",
     "nsfw": false,
-    "accent": "#f97316"
+    "accent": "#f97316",
+    "pinned": true
   },
   {
     "id": "chrome-commonmark",
@@ -4265,7 +4281,8 @@
     "costTier": "free",
     "costLabel": "免费",
     "nsfw": false,
-    "accent": "#2563eb"
+    "accent": "#2563eb",
+    "pinned": true
   },
   {
     "id": "chrome-ghxi",
@@ -9014,7 +9031,8 @@
     "costLabel": "免费",
     "nsfw": false,
     "accent": "#0ea5e9",
-    "fallbackIcon": "https://www.acgbox.link/wp-content/uploads/favicon/lab.magiconch.com.png"
+    "fallbackIcon": "https://www.acgbox.link/wp-content/uploads/favicon/lab.magiconch.com.png",
+    "pinned": true
   },
   {
     "id": "acgbox-ext-304",
@@ -9127,7 +9145,7 @@
     "nsfw": false,
     "accent": "#6366f1",
     "fallbackIcon": "https://www.acgbox.link/wp-content/uploads/favicon/Tampermonkey.png",
-    "pinned": false
+    "pinned": true
   },
   {
     "id": "acgbox-ext-311",
@@ -9143,7 +9161,8 @@
     "costLabel": "免费",
     "nsfw": false,
     "accent": "#6366f1",
-    "fallbackIcon": "https://www.acgbox.link/wp-content/uploads/favicon/greasyfork.org.png"
+    "fallbackIcon": "https://www.acgbox.link/wp-content/uploads/favicon/greasyfork.org.png",
+    "pinned": true
   },
   {
     "id": "acgbox-ext-312",
@@ -9159,7 +9178,8 @@
     "costLabel": "免费",
     "nsfw": false,
     "accent": "#6366f1",
-    "fallbackIcon": "https://www.acgbox.link/wp-content/uploads/favicon/greasyfork.org.png"
+    "fallbackIcon": "https://www.acgbox.link/wp-content/uploads/favicon/greasyfork.org.png",
+    "pinned": true
   },
   {
     "id": "acgbox-ext-322",
@@ -12458,7 +12478,8 @@
     "costLabel": "免费",
     "searchUrl": "https://huggingface.co/models?search={q}",
     "nsfw": false,
-    "accent": "#f59e0b"
+    "accent": "#f59e0b",
+    "pinned": true
   },
   {
     "id": "modelscope",
@@ -12477,7 +12498,8 @@
     "costLabel": "免费",
     "searchUrl": "https://modelscope.cn/models?name={q}",
     "nsfw": false,
-    "accent": "#6366f1"
+    "accent": "#6366f1",
+    "pinned": true
   },
   {
     "id": "kaggle",
@@ -12514,7 +12536,8 @@
     "costTier": "free",
     "costLabel": "免费",
     "nsfw": false,
-    "accent": "#f97316"
+    "accent": "#f97316",
+    "pinned": true
   },
   {
     "id": "baidu-aistudio",
