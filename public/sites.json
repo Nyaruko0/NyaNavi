@@ -12297,15 +12297,17 @@
     "name": "天机阁",
     "shortName": "天机",
     "url": "https://tianjg.com/",
-    "category": "tools",
+    "category": "anime_stream",
     "description": "知识、技能与实用数字资源聚合分享站。",
+    "costTier": "free",
+    "costLabel": "免费",
+    "clients": [],
     "tags": [
       "知识分享",
       "资源"
     ],
-    "costTier": "free",
-    "costLabel": "免费",
     "nsfw": false,
+    "pinned": true,
     "accent": "#3b82f6"
   },
   {
@@ -12313,14 +12315,16 @@
     "name": "云栈",
     "shortName": "云栈",
     "url": "https://yunyixi.com/",
-    "category": "tools",
+    "category": "acg_resources",
     "description": "轻量实用资源与网址合集小站。",
+    "costTier": "free",
+    "costLabel": "免费",
+    "clients": [],
     "tags": [
       "资源合集"
     ],
-    "costTier": "free",
-    "costLabel": "免费",
-    "nsfw": false,
+    "nsfw": true,
+    "pinned": false,
     "accent": "#0284c7"
   },
   {
