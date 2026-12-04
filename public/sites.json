@@ -1,5 +1,19 @@
 [
   {
+    "id": "custom-1796379977621",
+    "name": "Gemini Notebook",
+    "url": "https://notebook.google.com/",
+    "category": "dev_work",
+    "description": "自定义添加站点",
+    "costTier": "free",
+    "costLabel": "免费",
+    "clients": [],
+    "tags": [],
+    "nsfw": false,
+    "pinned": true,
+    "accent": "#ec4899"
+  },
+  {
     "id": "custom-1796228461930",
     "name": "硅基流动",
     "url": "https://www.siliconflow.cn/",
