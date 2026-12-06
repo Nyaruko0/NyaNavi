@@ -1,5 +1,19 @@
 [
   {
+    "id": "custom-1796547053473",
+    "name": "LDC查询",
+    "url": "https://credit.linux.do/",
+    "category": "dev_work",
+    "description": "自定义添加站点",
+    "costTier": "free",
+    "costLabel": "免费",
+    "clients": [],
+    "tags": [],
+    "nsfw": false,
+    "pinned": true,
+    "accent": "#38bdf8"
+  },
+  {
     "id": "custom-1796545678684",
     "name": "LD士多",
     "url": "https://ldcstore.com/",
