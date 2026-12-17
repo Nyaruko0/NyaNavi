@@ -3654,19 +3654,20 @@
   },
   {
     "id": "chrome-kemono",
-    "name": "Kemono",
+    "name": "pawchive",
     "shortName": "KM",
-    "url": "https://kemono.su/",
+    "url": "https://pawchive.pw/",
     "category": "acg_resources",
     "description": "Patreon / Pixiv Fanbox / Gumroad 等画师与同人赞助内容归档站。",
+    "costTier": "free",
+    "costLabel": "免费",
+    "searchUrl": "https://kemono.su/posts?q={q}",
+    "clients": [],
     "tags": [
       "Fanbox",
       "Patreon",
       "画师归档"
     ],
-    "costTier": "free",
-    "costLabel": "免费",
-    "searchUrl": "https://kemono.su/posts?q={q}",
     "nsfw": true,
     "pinned": false,
     "accent": "#f97316"
